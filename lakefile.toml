@@ -1,0 +1,6 @@
+name = "SIDEBSDFormationTransfer"
+version = "0.1.0"
+defaultTargets = ["SIDEBSDFormationTransfer"]
+
+[[lean_lib]]
+name = "SIDEBSDFormationTransfer"
