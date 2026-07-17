@@ -4,6 +4,20 @@
 
   BSD FORMATION TRANSFER
 
+  ⚠ SCAFFOLDING — PLACEMENT SKELETON OVER STIPULATED CONSTANTS.
+  Claim-bearing status WITHDRAWN 2026-07-17 (work-order W-5, PLACE-papers
+  OPEN_TRAILS). This kernel records WHERE the formation-transfer thesis places
+  each BSD component; it DERIVES NONE OF THEM. The conclusion-named `Bool := true`
+  fields (`location_transferred`, `multiplicity_specific_not_transferred`,
+  `Sha_finite_via_SIDE`, the `bsd_closure` stages, `framework_bounds_Sha`,
+  `transfers`) are STIPULATED PLACEMENT VALUES, not derivations; each dependent
+  `by decide` / `rfl` theorem certifies the stipulation ONLY (kin to the retired
+  hollow-Ostrowski instance and the Yang–Mills form-only twin, VERIFICATION_LOOM).
+  The DERIVE fork (proving BSD) was ruled out; the mathematics lives in the
+  manuscript leg, scoped at BSD_VIA_FORMATION_TRANSFER v0.1.1. Genuinely
+  structural (non-stipulated) content: the formation tuples, the mechanism-class
+  enumeration, and the critical-line / functional-equation encodings.
+
   Kernel verification that the completed elliptic curve L-function
   Λ(E, s) inherits the formation architecture of ξ(s):
 
@@ -201,10 +215,13 @@ theorem bsd_fully_closed : fully_closed bsd_closure = true := by decide
   question itself.
 -/
 
-/-- LOCATION is transferred from ξ via Formation Transfer. -/
+/-- STIPULATED PLACEMENT VALUE (not a derivation): the placement thesis
+    "LOCATION is transferred from ξ." `bsd_decomposition` certifies the
+    stipulation only. -/
 def location_transferred : Bool := true
 
-/-- MULTIPLICITY is BSD-specific content, NOT delivered by Formation Transfer. -/
+/-- STIPULATED PLACEMENT VALUE (not a derivation): the placement thesis
+    "MULTIPLICITY is BSD-specific, not delivered by Formation Transfer." -/
 def multiplicity_specific_not_transferred : Bool := true
 
 theorem bsd_decomposition :
@@ -259,7 +276,10 @@ def framework_bounds_Sha (f : ShaFramework) : Bool :=
 theorem all_frameworks_bound : ∀ f : ShaFramework, framework_bounds_Sha f = true := by
   intro f; cases f <;> decide
 
-/-- The SIDE-exclusion conclusion: Ш finite (no growth mechanism in catalogue). -/
+/-- STIPULATED PLACEMENT VALUE (not a derivation; name retained for citation
+    stability — GRH_CASCADE cites it as a `True`-stub). The placement thesis
+    "Ш finite via SIDE catalogue exhaustion"; `Sha_finite` below certifies the
+    stipulation ONLY, not the finiteness of Ш (an open problem). -/
 def Sha_finite_via_SIDE : Bool := true
 
 theorem Sha_finite : Sha_finite_via_SIDE = true := by decide

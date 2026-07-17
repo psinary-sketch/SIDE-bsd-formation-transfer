@@ -1,4 +1,6 @@
-# SIDE-bsd-formation-transfer v0.1
+# SIDE-bsd-formation-transfer v0.1.1
+
+> **⚠ SCAFFOLDING — placement skeleton over stipulated constants (claim-bearing status withdrawn 2026-07-17, work-order W-5).** This kernel records **where** the formation-transfer thesis places each BSD component; it **derives none of them**. The conclusion-named `Bool := true` fields (`location_transferred`, `Sha_finite_via_SIDE`, the `bsd_closure` stages, `framework_bounds_Sha`, `transfers`) are **stipulated placement values**, and each dependent `by decide`/`rfl` theorem certifies the stipulation only. The derive fork (proving BSD) was ruled out; the mathematics lives in the manuscript leg, scoped at `BSD_VIA_FORMATION_TRANSFER v0.1.1`.
 
 Kernel verification of the **BSD Formation Transfer**: the elliptic curve L-function Λ(E, s) inherits ξ(s)'s formation architecture — same tuple (2, 3, 2, 0) = 7, all seven mechanism classes transferring (some via Hasse), architecture fully closed, location of zeros delivered (Re(s) = 1), multiplicity at s = 1 remaining as BSD-specific content.
 
